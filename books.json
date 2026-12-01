@@ -1,13 +1,21 @@
 {
   "spotlight": {
-    "title": "100 Facts About The Taj Mahal",
-    "subtitle": "Built From a Broken Heart",
-    "description": "An emperor lost his beloved wife and spent 22 years and the labor of 20,000 workers building her a tomb. Then he was imprisoned by his own son, left to stare at it from a window until he died. 100 magnificent facts about the world's greatest monument to love.",
-    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/10.%20The%20Taj%20Mahal.jpg",
-    "amazon_url": "https://factologyguru.com/books/the-taj-mahal/",
-    "category": "Landmarks"
+    "title": "100 Facts About The Ant",
+    "subtitle": "The Tiny Insect That Builds Underground Civilizations",
+    "description": "Ants have been farming, waging war, keeping slaves, and building climate-controlled underground cities for 130 million years — long before humans existed. The combined weight of all ants on Earth is estimated to equal the combined weight of all humans. 100 facts about the insect that invented civilization before we did.",
+    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/1.%20The%20Ant.jpg",
+    "amazon_url": "https://factologyguru.com/books/the-ant/",
+    "category": "Insects and Bugs"
   },
   "books": [
+    {
+      "title": "100 Facts About The Taj Mahal",
+      "subtitle": "Built From a Broken Heart",
+      "description": "An emperor lost his beloved wife and spent 22 years and the labor of 20,000 workers building her a tomb. Then he was imprisoned by his own son, left to stare at it from a window until he died. 100 magnificent facts about the world's greatest monument to love.",
+      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/10.%20The%20Taj%20Mahal.jpg",
+      "amazon_url": "https://factologyguru.com/books/the-taj-mahal/",
+      "category": "Landmarks"
+    },
     {
       "title": "100 Facts About Pluto",
       "subtitle": "The Planet That Fought Back",
@@ -3199,14 +3207,6 @@
       "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/25.%20Pirate%20Weapons%20and%20Combat.jpg",
       "amazon_url": "#",
       "category": "Pirates and Buccaneers"
-    },
-    {
-      "title": "100 Facts About The Ant",
-      "subtitle": "The Tiny Insect That Builds Underground Civilizations",
-      "description": "Ants have been farming, waging war, keeping slaves, and building climate-controlled underground cities for 130 million years — long before humans existed. The combined weight of all ants on Earth is estimated to equal the combined weight of all humans. 100 facts about the insect that invented civilization before we did.",
-      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/1.%20The%20Ant.jpg",
-      "amazon_url": "#",
-      "category": "Insects and Bugs"
     },
     {
       "title": "100 Facts About The Honeybee",
