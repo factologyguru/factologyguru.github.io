@@ -1,13 +1,21 @@
 {
   "spotlight": {
-    "title": "100 Facts About The Dachshund",
-    "subtitle": "The Badger Hunter with the Most Recognizable Body in the World",
-    "description": "The Dachshund's elongated body and short legs were deliberately bred so it could dig into badger burrows and fight the animal underground. That same body shape now makes them one of the world's most popular companion dogs. 100 facts about the dog whose entire anatomy was designed for a fight most people have forgotten about.",
-    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/6.%20The%20Dachshund.jpg",
-    "amazon_url": "https://factologyguru.com/books/the-dachshund/",
-    "category": "Dogs"
+    "title": "100 Facts About The Bengal Cat",
+    "subtitle": "The Domestic Cat That Looks Like a Wild Leopard",
+    "description": "Bengal cats are part Asian leopard cat — a genuinely wild species — and early generations were so feral they were considered dangerous to keep. Modern Bengals retain the spots and the intelligence but have been bred to channel their wildness into play rather than survival. 100 facts about the most visually dramatic domestic cat on Earth.",
+    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/4.%20The%20Bengal%20Cat.jpg",
+    "amazon_url": "https://factologyguru.com/books/the-bengal-cat/",
+    "category": "Cats"
   },
   "books": [
+    {
+      "title": "100 Facts About The Dachshund",
+      "subtitle": "The Badger Hunter with the Most Recognizable Body in the World",
+      "description": "The Dachshund's elongated body and short legs were deliberately bred so it could dig into badger burrows and fight the animal underground. That same body shape now makes them one of the world's most popular companion dogs. 100 facts about the dog whose entire anatomy was designed for a fight most people have forgotten about.",
+      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/6.%20The%20Dachshund.jpg",
+      "amazon_url": "https://factologyguru.com/books/the-dachshund/",
+      "category": "Dogs"
+    },
     {
       "title": "100 Facts About Albert Einstein",
       "subtitle": "The Physicist Who Rewrote the Laws of the Universe",
@@ -2711,14 +2719,6 @@
       "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/25.%20Dogs%20and%20Their%20Humans.jpg",
       "amazon_url": "#",
       "category": "Dogs"
-    },
-    {
-      "title": "100 Facts About The Bengal Cat",
-      "subtitle": "The Domestic Cat That Looks Like a Wild Leopard",
-      "description": "Bengal cats are part Asian leopard cat — a genuinely wild species — and early generations were so feral they were considered dangerous to keep. Modern Bengals retain the spots and the intelligence but have been bred to channel their wildness into play rather than survival. 100 facts about the most visually dramatic domestic cat on Earth.",
-      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/4.%20The%20Bengal%20Cat.jpg",
-      "amazon_url": "#",
-      "category": "Cats"
     },
     {
       "title": "100 Facts About The Siamese Cat",
