@@ -1,13 +1,21 @@
 {
   "spotlight": {
-    "title": "100 Facts About The Honeybee",
-    "subtitle": "The Insect Responsible for One Third of Our Food",
-    "description": "A single honeybee will produce only one twelfth of a teaspoon of honey in its entire lifetime — and visit up to 1,500 flowers to do it. One third of every bite of food humans eat exists because a bee pollinated it. 100 facts about the insect that holds the global food supply together.",
-    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20The%20Honeybee.jpg",
-    "amazon_url": "https://factologyguru.com/books/the-honeybee/",
-    "category": "Insects and Bugs"
+    "title": "100 Facts About Nikola Tesla",
+    "subtitle": "The Forgotten Genius Behind the Modern Electrical World",
+    "description": "Tesla designed the alternating current system that powers every home on Earth, claimed to have invented a death ray, and died alone and broke in a New York hotel room while his rival Thomas Edison was celebrated as America's greatest inventor. 100 facts about the scientist history forgot and then remembered all at once.",
+    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20Nikola%20Tesla.jpg",
+    "amazon_url": "https://factologyguru.com/books/nikola-tesla/",
+    "category": "Famous Scientists and Inventors"
   },
   "books": [
+    {
+      "title": "100 Facts About The Honeybee",
+      "subtitle": "The Insect Responsible for One Third of Our Food",
+      "description": "A single honeybee will produce only one twelfth of a teaspoon of honey in its entire lifetime — and visit up to 1,500 flowers to do it. One third of every bite of food humans eat exists because a bee pollinated it. 100 facts about the insect that holds the global food supply together.",
+      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20The%20Honeybee.jpg",
+      "amazon_url": "https://factologyguru.com/books/the-honeybee/",
+      "category": "Insects and Bugs"
+    },
     {
       "title": "100 Facts About The Bengal Cat",
       "subtitle": "The Domestic Cat That Looks Like a Wild Leopard",
@@ -3407,14 +3415,6 @@
       "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/25.%20The%20Katydid.jpg",
       "amazon_url": "#",
       "category": "Insects and Bugs"
-    },
-    {
-      "title": "100 Facts About Nikola Tesla",
-      "subtitle": "The Forgotten Genius Behind the Modern Electrical World",
-      "description": "Tesla designed the alternating current system that powers every home on Earth, claimed to have invented a death ray, and died alone and broke in a New York hotel room while his rival Thomas Edison was celebrated as America's greatest inventor. 100 facts about the scientist history forgot and then remembered all at once.",
-      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20Nikola%20Tesla.jpg",
-      "amazon_url": "#",
-      "category": "Famous Scientists and Inventors"
     },
     {
       "title": "100 Facts About Isaac Newton",
