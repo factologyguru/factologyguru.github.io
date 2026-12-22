@@ -1,13 +1,21 @@
 {
   "spotlight": {
-    "title": "100 Facts About Nikola Tesla",
-    "subtitle": "The Forgotten Genius Behind the Modern Electrical World",
-    "description": "Tesla designed the alternating current system that powers every home on Earth, claimed to have invented a death ray, and died alone and broke in a New York hotel room while his rival Thomas Edison was celebrated as America's greatest inventor. 100 facts about the scientist history forgot and then remembered all at once.",
-    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20Nikola%20Tesla.jpg",
-    "amazon_url": "https://factologyguru.com/books/nikola-tesla/",
-    "category": "Famous Scientists and Inventors"
+    "title": "100 Facts About The Sagrada Familia",
+    "subtitle": "140 Years and Still Not Finished",
+    "description": "Construction began in 1882. The architect who took it over was killed by a tram in 1926. The building is still not complete. 100 incredible facts about the most ambitious church ever attempted.",
+    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/11.%20The%20Sagrada%20Familia.jpg",
+    "amazon_url": "https://factologyguru.com/books/the-sagrada-familia/",
+    "category": "Landmarks"
   },
   "books": [
+    {
+      "title": "100 Facts About Nikola Tesla",
+      "subtitle": "The Forgotten Genius Behind the Modern Electrical World",
+      "description": "Tesla designed the alternating current system that powers every home on Earth, claimed to have invented a death ray, and died alone and broke in a New York hotel room while his rival Thomas Edison was celebrated as America's greatest inventor. 100 facts about the scientist history forgot and then remembered all at once.",
+      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/2.%20Nikola%20Tesla.jpg",
+      "amazon_url": "https://factologyguru.com/books/nikola-tesla/",
+      "category": "Famous Scientists and Inventors"
+    },
     {
       "title": "100 Facts About The Honeybee",
       "subtitle": "The Insect Responsible for One Third of Our Food",
@@ -1703,14 +1711,6 @@
       "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/100.%20The%20Green%20Children%20of%20Woolpit.jpg",
       "amazon_url": "#",
       "category": "Mystery"
-    },
-    {
-      "title": "100 Facts About The Sagrada Familia",
-      "subtitle": "140 Years and Still Not Finished",
-      "description": "Construction began in 1882. The architect who took it over was killed by a tram in 1926. The building is still not complete. 100 incredible facts about the most ambitious church ever attempted.",
-      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/11.%20The%20Sagrada%20Familia.jpg",
-      "amazon_url": "#",
-      "category": "Landmarks"
     },
     {
       "title": "100 Facts About Mount Rushmore",
