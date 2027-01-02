@@ -1,13 +1,21 @@
 {
   "spotlight": {
-    "title": "100 Facts About The Poodle",
-    "subtitle": "The Dog Behind the Curls That Was Bred for the Hunt",
-    "description": "The Poodle's famous show cut was originally a practical hunting modification — the pompoms were left to protect joints and vital organs from cold water while excess fur was shaved to reduce drag. They are the second most intelligent dog breed ever tested. 100 facts about the hunting dog the world decided to dress up instead.",
-    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/7.%20The%20Poodle.jpg",
-    "amazon_url": "https://factologyguru.com/books/the-poodle/",
-    "category": "Dogs"
+    "title": "100 Facts About The Praying Mantis",
+    "subtitle": "The Ambush Hunter That Sees the World in 3D",
+    "description": "The praying mantis is the only insect with a single ear — located in the middle of its chest — and the only insect that can see in three dimensions. It can rotate its head 180 degrees and strikes prey faster than the human eye can follow. 100 facts about the most sophisticated predator in the insect world.",
+    "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/3.%20The%20Praying%20Mantis.jpg",
+    "amazon_url": "https://factologyguru.com/books/the-praying-mantis/",
+    "category": "Insects and Bugs"
   },
   "books": [
+    {
+      "title": "100 Facts About The Poodle",
+      "subtitle": "The Dog Behind the Curls That Was Bred for the Hunt",
+      "description": "The Poodle's famous show cut was originally a practical hunting modification — the pompoms were left to protect joints and vital organs from cold water while excess fur was shaved to reduce drag. They are the second most intelligent dog breed ever tested. 100 facts about the hunting dog the world decided to dress up instead.",
+      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/7.%20The%20Poodle.jpg",
+      "amazon_url": "https://factologyguru.com/books/the-poodle/",
+      "category": "Dogs"
+    },
     {
       "title": "100 Facts About Loki",
       "subtitle": "The Norse Trickster Who Triggered Ragnarok",
@@ -3231,14 +3239,6 @@
       "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/25.%20Pirate%20Weapons%20and%20Combat.jpg",
       "amazon_url": "#",
       "category": "Pirates and Buccaneers"
-    },
-    {
-      "title": "100 Facts About The Praying Mantis",
-      "subtitle": "The Ambush Hunter That Sees the World in 3D",
-      "description": "The praying mantis is the only insect with a single ear — located in the middle of its chest — and the only insect that can see in three dimensions. It can rotate its head 180 degrees and strikes prey faster than the human eye can follow. 100 facts about the most sophisticated predator in the insect world.",
-      "cover": "https://factologyguru.github.io/2.%20BOOK%20COVERS/3.%20The%20Praying%20Mantis.jpg",
-      "amazon_url": "#",
-      "category": "Insects and Bugs"
     },
     {
       "title": "100 Facts About The Dragonfly",
